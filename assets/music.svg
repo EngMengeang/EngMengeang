@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="200" viewBox="0 0 590 200" role="img" aria-label="Music Recommendation">
+<rect x="1" y="1" width="588" height="198" rx="14" fill="#120d28" stroke="#7ef3ff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="28" y="26" width="44" height="4" rx="2" fill="#7ef3ff"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#7ef3ff">RECOMMENDER SYSTEMS</text>
+<text x="28" y="90" font-size="26" font-weight="700" fill="#fff">Music Recommendation</text>
+<text x="28" y="122" font-size="16" fill="#c9c3e6">Clusters listeners by taste, then suggests artists</text>
+<text x="28" y="144" font-size="16" fill="#c9c3e6">and songs. Learns from 16.9M Last.fm plays.</text>
+<text x="28" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#7ef3ff">K-means · GMM · Random Forest · Streamlit</text>
+</g></svg>
