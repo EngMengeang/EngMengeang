@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="200" viewBox="0 0 590 200" role="img" aria-label="RIWAS">
+<rect x="1" y="1" width="588" height="198" rx="14" fill="#120d28" stroke="#b69cff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="28" y="26" width="44" height="4" rx="2" fill="#b69cff"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#b69cff">PLATFORM</text>
+<text x="28" y="90" font-size="26" font-weight="700" fill="#fff">RIWAS</text>
+<text x="28" y="122" font-size="16" fill="#c9c3e6">Recruitment workflow system with job</text>
+<text x="28" y="144" font-size="16" fill="#c9c3e6">recommendations and resume text extraction.</text>
+<text x="28" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#b69cff">React · Node.js · FastAPI · Sentence-BERT</text>
+</g></svg>
