@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="200" viewBox="0 0 590 200" role="img" aria-label="Khmer Handwriting OCR">
+<rect x="1" y="1" width="588" height="198" rx="14" fill="#120d28" stroke="#ff6ec7" stroke-opacity=".55" stroke-width="2"/>
+<rect x="28" y="26" width="44" height="4" rx="2" fill="#ff6ec7"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="28" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#ff6ec7">COMPUTER VISION</text>
+<text x="28" y="90" font-size="26" font-weight="700" fill="#fff">Khmer Handwriting OCR</text>
+<text x="28" y="122" font-size="16" fill="#c9c3e6">Reads a line of handwritten Khmer. CRNN + CTC,</text>
+<text x="28" y="144" font-size="16" fill="#c9c3e6">trained from scratch. 5.96% CER with language model.*</text>
+<text x="28" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#ff6ec7">PyTorch · CTC · beam search</text>
+</g></svg>
