@@ -19,7 +19,7 @@
 <g class="f"><circle cx="1100" cy="66" r="14" fill="#8ad8ff"/></g>
 <path d="M0 262 L130 215 L230 255 L370 205 L520 268 L690 228 L830 270 L990 218 L1110 258 L1200 232 V300 H0Z" fill="#4a2269"/>
 <path d="M0 285 L170 250 L320 288 L500 255 L700 292 L900 258 L1060 290 L1200 268 V300 H0Z" fill="#1c0f35"/>
-<text x="60" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#ffb4e1">MISSION CONTROL · PHNOM PENH</text>
+<text x="60" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#ffb4e1">HELLO WORLD FROM CAMBODIA 🇰🇭</text>
 <text x="56" y="140" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="url(#name)">Eng Mengeang</text>
 <text class="t a" x="60" y="196" style="animation-delay:0s">&gt; Data Analyst &amp; AI<tspan class="c"> _</tspan></text>
 <text class="t" x="60" y="196" style="animation-delay:3s">&gt; Teaching machines to read Khmer handwriting<tspan class="c"> _</tspan></text>
