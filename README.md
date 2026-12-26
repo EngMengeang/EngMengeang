@@ -9,7 +9,7 @@
 
 ```python
 mengeang = {
-    "now":    "Young Talent (IT Data Analyst & AI) @ Chip Mong Land",
+    "now":    "IT Data Analyst & AI",
     "study":  "Year 4, Data Science @ CADT",
     "before": "AI Engineer Intern @ CheckinMe (chatbots & AI agents)",
     "also":   "Mentor track: Digital & Media Information Literacy",
