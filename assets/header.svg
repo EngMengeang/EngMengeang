@@ -21,7 +21,7 @@
 <path d="M0 285 L170 250 L320 288 L500 255 L700 292 L900 258 L1060 290 L1200 268 V300 H0Z" fill="#1c0f35"/>
 <text x="60" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#ffb4e1">MISSION CONTROL · PHNOM PENH</text>
 <text x="56" y="140" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="url(#name)">Eng Mengeang</text>
-<text class="t a" x="60" y="196" style="animation-delay:0s">&gt; Data Analyst &amp; AI @ Chip Mong Land<tspan class="c"> _</tspan></text>
+<text class="t a" x="60" y="196" style="animation-delay:0s">&gt; Data Analyst &amp; AI<tspan class="c"> _</tspan></text>
 <text class="t" x="60" y="196" style="animation-delay:3s">&gt; Teaching machines to read Khmer handwriting<tspan class="c"> _</tspan></text>
 <text class="t" x="60" y="196" style="animation-delay:6s">&gt; Building AI agents and recommenders<tspan class="c"> _</tspan></text>
 <text class="t" x="60" y="196" style="animation-delay:9s">&gt; Year 4 Data Science @ CADT<tspan class="c"> _</tspan></text>
